@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: skilldecode-ai
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_MODEL
+        value: gemini-3.1-flash-lite
+      - key: GEMINI_TIMEOUT_MS
+        value: "30000"
+      - key: GEMINI_API_KEY
+        sync: false

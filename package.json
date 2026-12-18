@@ -1,0 +1,30 @@
+{
+  "name": "skilldecode-ai",
+  "version": "1.0.0",
+  "description": "SkillDecode AI - Understand the Job. Discover Your Skills. Build Your Future. AI-powered job description decoder and personalized learning roadmap generator for college students.",
+  "main": "server.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "gemini",
+    "ai",
+    "job-description",
+    "learning-roadmap",
+    "students",
+    "express"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0"
+  }
+}
